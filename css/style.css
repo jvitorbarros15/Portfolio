@@ -3560,3 +3560,44 @@ body {
         transition-delay: 0s !important;
     }
 }
+
+.featured-work {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 22px;
+    pointer-events: auto;
+}
+
+.featured-work a {
+    display: grid;
+    gap: 3px;
+    min-width: 148px;
+    padding: 9px 12px;
+    text-align: left;
+    text-decoration: none;
+    color: var(--ink);
+    background: color-mix(in srgb, var(--surface) 78%, transparent);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    transition: border-color 160ms ease, transform 160ms var(--ease-out);
+}
+
+.featured-work strong {
+    font-size: 0.86rem;
+}
+
+.featured-work span {
+    font-family: var(--font-mono);
+    font-size: 0.62rem;
+    color: var(--ink-soft);
+}
+
+.featured-work a:hover,
+.featured-work a:focus-visible {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+}
+
+.personal-info-centered > :nth-child(6) { animation-delay: 920ms; }

@@ -1820,6 +1820,11 @@ function changeWallpaper(type, customWallpaper = null) {
                     <h2>Software &amp; AI Developer</h2>
                     <p class="welcome-message">Recent Penn State graduate building production software and applied AI.</p>
                     <p class="welcome-message" style="font-size: 0.9rem; margin-top: 10px;">Open Start for recruiter shortcuts, projects, and experience.</p>
+                    <nav class="featured-work" aria-label="Featured work">
+                        <a href="./case-studies/clareia.html" data-track="Featured: Clareia"><strong>Clareia</strong><span>592 deputies, R$ 256M traced</span></a>
+                        <a href="./blueprint.html#forja" data-track="Featured: Forja"><strong>Forja</strong><span>issue to reviewed PR</span></a>
+                        <a href="./blueprint.html#kaizen" data-track="Featured: kaizen-loop"><strong>kaizen-loop</strong><span>scores coding agents</span></a>
+                    </nav>
                 </div>
             `;
             desktop.prepend(personalizationOverlay);
@@ -1863,6 +1868,11 @@ function changeWallpaper(type, customWallpaper = null) {
                         <h2>Software &amp; AI Developer</h2>
                         <p class="welcome-message">Recent Penn State graduate building production software and applied AI.</p>
                         <p class="welcome-message" style="font-size: 0.9rem; margin-top: 10px;">Open Start for recruiter shortcuts, projects, and experience.</p>
+                    <nav class="featured-work" aria-label="Featured work">
+                        <a href="./case-studies/clareia.html" data-track="Featured: Clareia"><strong>Clareia</strong><span>592 deputies, R$ 256M traced</span></a>
+                        <a href="./blueprint.html#forja" data-track="Featured: Forja"><strong>Forja</strong><span>issue to reviewed PR</span></a>
+                        <a href="./blueprint.html#kaizen" data-track="Featured: kaizen-loop"><strong>kaizen-loop</strong><span>scores coding agents</span></a>
+                    </nav>
                     </div>
                 `;
                 desktop.prepend(fallbackOverlay);
@@ -1882,6 +1892,11 @@ function changeWallpaper(type, customWallpaper = null) {
                     <h2>Software &amp; AI Developer</h2>
                     <p class="welcome-message">Recent Penn State graduate building production software and applied AI.</p>
                     <p class="welcome-message" style="font-size: 0.9rem; margin-top: 10px;">Open Start for recruiter shortcuts, projects, and experience.</p>
+                    <nav class="featured-work" aria-label="Featured work">
+                        <a href="./case-studies/clareia.html" data-track="Featured: Clareia"><strong>Clareia</strong><span>592 deputies, R$ 256M traced</span></a>
+                        <a href="./blueprint.html#forja" data-track="Featured: Forja"><strong>Forja</strong><span>issue to reviewed PR</span></a>
+                        <a href="./blueprint.html#kaizen" data-track="Featured: kaizen-loop"><strong>kaizen-loop</strong><span>scores coding agents</span></a>
+                    </nav>
                 </div>
             `;
             desktop.prepend(defaultOverlay);
