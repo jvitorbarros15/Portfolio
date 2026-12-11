@@ -279,30 +279,32 @@
                         </div>
                     </article>
 
-                    <article class="project-item project-card" data-track="Project: Clareia Factory">
+                    <article class="project-item project-card" data-track="Project: Forja">
                         <div class="project-visual project-visual-concept">
                             <i class="fas fa-industry"></i>
-                            <div><strong>Issue → reviewed PR</strong><span>10 merged in its first 2 days</span></div>
-                            <span class="project-visual-label"><i class="fas fa-robot"></i> Multi-agent CI</span>
+                            <div><strong>Issue → reviewed PR</strong><span>7 merged on a real site</span></div>
+                            <span class="project-visual-label"><i class="fas fa-robot"></i> Claude Code plugin</span>
                         </div>
                         <div class="project-card-body">
-                        <div class="project-card-kicker"><span>Built for Clareia</span><span>2026</span></div>
-                        <h3>Clareia Software Factory — Issue to Merged PR</h3>
-                        <p>A production line that turns a GitHub issue labeled <code>fabrica</code> into a reviewed, tested pull request, so one person can maintain a data-heavy public site. A deterministic step decider runs the flow; a local 4B model triages each issue's risk tier (it can only raise it), Claude writes the spec and guards risky changes, while cheaper models (Codex, Gemini, Haiku) do most of the building and reviewing.</p>
+                        <div class="project-card-kicker"><span>Open source · MIT</span><span>2026</span></div>
+                        <h3>Forja — Issue-to-PR Software Factory for Claude Code</h3>
+                        <p>I was tired of babysitting AI coding sessions. Forja is a Claude Code plugin: put the <code>forja</code> label on a GitHub issue and it writes a spec, builds the change in its own git worktree, runs the repo's checks, has other models review it and opens the pull request. By default nothing merges until I approve.</p>
                         <ul class="project-proof">
-                            <li>Code commits only after typecheck, tests, a full build and a headless UI check pass; merge is refused unless every review is newer than the build</li>
-                            <li>The reviewer is always a different vendor than the builder; money, CPF, data and deploy changes (tier C) also get Opus security and Fable data reviews and wait for me</li>
-                            <li>First 2 days: 10 merged pull requests; hardening after an audit is in progress</li>
+                            <li>Risk decides the process: each issue gets a tier (A, B or C) that sets which reviews run: code, quality, a UI review scored from screenshots, and security on the riskiest tier</li>
+                            <li>Works with Claude alone; Codex, Gemini and a local Ollama triage model are optional, and triage can raise a tier but never lower it</li>
+                            <li>453 tests with CI on Windows, macOS and Linux, no npm dependencies; 7 pull requests merged on a real Next.js site, and 2 min 19 s from issue to merge-ready PR in the acceptance run</li>
                         </ul>
                         <div class="project-links">
-                            <a href="./blueprint.html#fabrica" class="btn btn-secondary" data-track="Project: Clareia Factory - Architecture"><i class="fas fa-drafting-compass"></i> Architecture</a>
+                            <a href="./blueprint.html#forja" class="btn btn-secondary" data-track="Project: Forja - Architecture"><i class="fas fa-drafting-compass"></i> Architecture</a>
+                            <a href="https://github.com/jvitorbarros15/forja" class="btn" target="_blank" rel="noopener noreferrer" data-track="Project: Forja - GitHub"><i class="fab fa-github"></i> View Code</a>
                         </div>
                         <div class="technologies">
                             <span class="tech-tag">Node.js</span>
-                            <span class="tech-tag">GitHub Actions</span>
-                            <span class="tech-tag">Claude</span>
+                            <span class="tech-tag">Claude Code plugins</span>
+                            <span class="tech-tag">GitHub CLI</span>
                             <span class="tech-tag">Codex</span>
                             <span class="tech-tag">Gemini</span>
+                            <span class="tech-tag">Ollama</span>
                         </div>
                         </div>
                     </article>
@@ -728,7 +730,17 @@
                                 <li>Built a dual-capture ingestion pipeline that reconciles the open-data API against the annual expense file; a second implementation recomputes every total before release, holding about <strong>180 deputy-months</strong> for review instead of showing R$ 0.</li>
                                 <li>Cut first load from <strong>174 MB to 6.4 MB</strong> (613 to 28 requests) by precomputing aggregates, made ranking re-sorts <strong>9x faster</strong> (1.2 s to 0.13 s), and gated every deploy on a PII scan and Playwright checks.</li>
                                 <li>Built a read-only Go and PostgreSQL REST API (OpenAPI 3.1); k6 load tests exposed an endpoint re-aggregating 123K rows per request, and pre-aggregating at load time cut its p95 <strong>~190 ms to ~15 ms</strong> and raised zero-drop throughput <strong>168 to 850+ req/s</strong>.</li>
-                                <li>Built a multi-agent factory that takes a GitHub issue to a merged pull request: a local model triages risk; Claude Sonnet writes the spec; Haiku, Codex, Gemini and local models build; a different vendor's model reviews; Opus and Fable audit security-critical changes, which wait for my approval. <strong>17 PRs</strong> merged in its first 3 days.</li>
+                            </ul>
+                        </article>
+                        <article class="rv-entry">
+                            <header class="rv-entry-head">
+                                <h4><a href="https://github.com/jvitorbarros15/forja" target="_blank" rel="noopener noreferrer">Forja, Issue-to-PR Software Factory for Claude Code</a></h4>
+                                <span class="rv-date">Nov 2026 – Present</span>
+                            </header>
+                            <p class="rv-org">Node.js, Claude Code plugins, GitHub CLI</p>
+                            <ul class="rv-bullets">
+                                <li>Built an open-source Claude Code plugin that turns a labeled GitHub issue into a reviewed pull request: it writes a spec, builds in its own git worktree, runs the repo's checks, and has other models review by risk tier; nothing merges without approval by default.</li>
+                                <li><strong>453 tests</strong> on Windows, macOS and Linux CI; <strong>7 pull requests</strong> merged on a real Next.js site; issue to merge-ready PR in <strong>2 min 19 s</strong>.</li>
                             </ul>
                         </article>
                         <article class="rv-entry">
@@ -1149,7 +1161,6 @@
                         </div>
                         <div class="project-links">
                             <a href="./blueprint.html#clareia" class="btn" data-track="Current: Clareia - Architecture"><i class="fas fa-drafting-compass"></i> Architecture</a>
-                            <a href="./blueprint.html#fabrica" class="btn" data-track="Current: Clareia - Factory"><i class="fas fa-industry"></i> Software Factory</a>
                             <a href="./case-studies/clareia.html" class="btn" data-track="Current: Clareia - Case Study"><i class="fas fa-book-open"></i> Case Study</a>
                             <a href="https://clareia.clareia.workers.dev" class="btn" target="_blank" rel="noopener noreferrer" data-track="Current: Clareia - Live"><i class="fas fa-external-link-alt"></i> Live Site</a>
                             <a href="https://github.com/jvitorbarros15/clareia" class="btn" target="_blank" rel="noopener noreferrer" data-track="Current: Clareia - GitHub"><i class="fab fa-github"></i> View Code</a>
