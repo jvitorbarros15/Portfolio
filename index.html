@@ -107,7 +107,8 @@
                             ],
                             "sameAs": [
                                     "https://github.com/jvitorbarros15",
-                                    "https://www.linkedin.com/in/joaovi/"
+                                    "https://www.linkedin.com/in/joaovi/",
+                                    "https://orcid.org/0009-0003-0877-2582"
                             ]
                     },
                     {
@@ -136,7 +137,7 @@
         <aside class="desk-note" id="desk-note" aria-label="What I am working on now">
             <div class="desk-note-grip"><span>Now</span><i class="fas fa-grip" aria-hidden="true"></i></div>
             <ul>
-                <li><strong>Clareia</strong><span>Live · Go API built</span></li>
+                <li><strong>Clareia</strong><span>Live · deputies and senators</span></li>
                 <li><strong>Forja</strong><span>Open source · Claude Code plugin</span></li>
                 <li><strong>kaizen-loop</strong><span>Stage 1 of 3 built</span></li>
                 <li><strong>New Home Imóveis</strong><span>Client · launch prep</span></li>
@@ -196,6 +197,20 @@
                 <div class="icon-text">Certifications</div>
             </div>
 
+            <div class="icon" data-window="research">
+                <div class="icon-img research-icon">
+                    <i class="fas fa-flask"></i>
+                </div>
+                <div class="icon-text">Research</div>
+            </div>
+
+            <div class="icon" data-window="channels">
+                <div class="icon-img channels-icon">
+                    <i class="fas fa-video"></i>
+                </div>
+                <div class="icon-text">Channels</div>
+            </div>
+
             <div class="icon" data-window="current">
                 <div class="icon-img current-icon">
                     <i class="fas fa-terminal"></i>
@@ -245,7 +260,7 @@
                         <div>
                             <span class="projects-eyebrow">Selected work</span>
                             <h2>Products, production systems, and applied AI</h2>
-                            <p>Six projects chosen for engineering depth, real-world use, and measurable outcomes.</p>
+                            <p>Projects chosen for engineering depth, real-world use, and measurable outcomes.</p>
                         </div>
                         <a href="https://github.com/jvitorbarros15" class="btn projects-github-btn" target="_blank" rel="noopener noreferrer" data-track="Projects: View All GitHub"><i class="fab fa-github"></i> All repositories</a>
                     </div>
@@ -254,22 +269,22 @@
                     <article class="project-item project-card" data-track="Project: Clareia">
                         <div class="project-visual project-visual-concept">
                             <i class="fas fa-landmark"></i>
-                            <div><strong>Clareia</strong><span>592 deputies, every figure sourced</span></div>
+                            <div><strong>Clareia</strong><span>Deputies and senators, every figure sourced</span></div>
                             <span class="project-visual-label"><i class="fas fa-database"></i> Public data</span>
                         </div>
                         <div class="project-card-body">
-                        <div class="project-card-kicker"><span>500+ users</span><span>2026</span></div>
-                        <h3>Clareia — Brazil Congress Transparency Site</h3>
-                        <p>Built and launched a public transparency site covering all 592 federal deputies: 226,000+ expense records (R$ 256M), 22,700 bills, and 473,000 roll-call votes, every figure traceable to its official source.</p>
+                        <div class="project-card-kicker"><span>Live at clareia.org</span><span>2026</span></div>
+                        <h3>Clareia: Brazil Congress Transparency Site</h3>
+                        <p>Built and launched a public transparency site covering Brazil's federal deputies and senators: 850,000+ expense records from the lower house, 2023 to October 2026, plus 22,700 bills and 473,000 roll-call votes, every figure traceable to its official source.</p>
                         <ul class="project-proof">
-                            <li>Dual-capture ingestion reconciles the Chamber's open-data API against its annual CEAP file; a second implementation re-audits every total and holds ~180 unconfirmed deputy-months for review instead of showing them as R$0</li>
+                            <li>Dual-capture ingestion reconciles the Chamber's open-data API against its annual CEAP file; a second implementation re-audits every total and held ~180 unconfirmed deputy-months of 2025 for review instead of showing them as R$0</li>
                             <li>Initial load cut from 174 MB to 6.4 MB (613 requests → 28); ranking re-sorts ~9× faster (1.2 s to 0.13 s)</li>
                         </ul>
                         <div class="project-links">
                             <a href="./blueprint.html#clareia" class="btn btn-secondary" data-track="Project: Clareia - Architecture"><i class="fas fa-drafting-compass"></i> Architecture</a>
                             <a href="./case-studies/clareia.html" class="btn btn-secondary" data-track="Project: Clareia - Case Study"><i class="fas fa-book-open"></i> Case Study</a>
                             <a href="https://github.com/jvitorbarros15/clareia" class="btn" target="_blank" rel="noopener noreferrer" data-track="Project: Clareia - GitHub"><i class="fab fa-github"></i> View Code</a>
-                            <a href="https://clareia.clareia.workers.dev/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" data-track="Project: Clareia - Live Demo"><i class="fas fa-external-link-alt"></i> Live App</a>
+                            <a href="https://clareia.org" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" data-track="Project: Clareia - Live Demo"><i class="fas fa-external-link-alt"></i> Live App</a>
                         </div>
                         <div class="technologies">
                             <span class="tech-tag">TypeScript</span>
@@ -288,8 +303,8 @@
                         </div>
                         <div class="project-card-body">
                         <div class="project-card-kicker"><span>Open source · MIT</span><span>2026</span></div>
-                        <h3>Forja — Issue-to-PR Software Factory for Claude Code</h3>
-                        <p>I was tired of babysitting AI coding sessions. Forja is a Claude Code plugin: put the <code>forja</code> label on a GitHub issue and it writes a spec, builds the change in its own git worktree, runs the repo's checks, has other models review it and opens the pull request. By default nothing merges until I approve.</p>
+                        <h3>Forja: Software Factory for Your GitHub Repo</h3>
+                        <p>Forja is a software factory for your GitHub repo. You label an issue, and it writes the spec, builds the change, has a different model review it, opens the pull request and waits for approval. It runs as a Claude Code plugin, works in its own git worktree and runs the repo's checks before review.</p>
                         <ul class="project-proof">
                             <li>Risk decides the process: each issue gets a tier (A, B or C) that sets which reviews run: code, quality, a UI review scored from screenshots, and security on the riskiest tier</li>
                             <li>Works with Claude alone; Codex, Gemini and a local Ollama triage model are optional, and triage can raise a tier but never lower it</li>
@@ -318,7 +333,7 @@
                         </div>
                         <div class="project-card-body">
                         <div class="project-card-kicker"><span>Open source · in progress</span><span>2026</span></div>
-                        <h3>kaizen-loop — Self-Improvement Loop for Coding Agents</h3>
+                        <h3>kaizen-loop: Self-Improvement Loop for Coding Agents</h3>
                         <p>Coding agents repeat the same mistakes because nothing they learn in one session reaches the next. kaizen-loop records every Claude Code session through a plugin hook, removes secrets before anything touches disk, and scores each task from real signals plus a blind judge.</p>
                         <ul class="project-proof">
                             <li>Score 0–10: blind-judge quality 40%, efficiency 30%, cost 30% against your own median; a failing last test run caps it at 4.0</li>
@@ -367,7 +382,7 @@
                         </div>
                         <div class="project-card-body">
                         <div class="project-card-kicker"><span>Paying client</span><span>2026</span></div>
-                        <h3>New Home Imóveis — Client Platform</h3>
+                        <h3>New Home Imóveis: Client Platform</h3>
                         <p>Shipped a full-stack real-estate platform that saves every inquiry before handing the buyer to WhatsApp, and gives a non-technical team an admin area for listings, images and leads, secured with Row Level Security and two-factor login.</p>
                         <ul class="project-proof">
                             <li>Production client delivery from database through interface</li>
@@ -396,7 +411,7 @@
                         </div>
                         <div class="project-card-body">
                         <div class="project-card-kicker"><span>Open source · local first</span><span>2026</span></div>
-                        <h3>Spark — Local Idea Workbench</h3>
+                        <h3>Spark: Local Idea Workbench</h3>
                         <p>A local workbench for capturing ideas by text or dictation and testing them with models, built on Node and SQLite with zero dependencies. Anything a model writes stays a reviewable draft and can never fill an evidence field, and private entries never leave the computer.</p>
                         <ul class="project-proof">
                             <li>Decision engine reads token probabilities instead of trusting a model's stated confidence; unsure captures are asked about, not guessed</li>
@@ -424,7 +439,7 @@
                         </div>
                         <div class="project-card-body">
                         <div class="project-card-kicker"><span>Open source · on npm</span><span>2026</span></div>
-                        <h3>Agent Party — Dashboard for AI Coding Agents</h3>
+                        <h3>Agent Party: Dashboard for AI Coding Agents</h3>
                         <p>A pixel-art dashboard that shows every AI coding agent on your machine: what it is doing, how much context it has left and what it costs. It reads Claude Code, Codex, Cursor, Gemini CLI, Cline, Aider and OpenCode sessions read-only, with one small adapter file per tool.</p>
                         <ul class="project-proof">
                             <li>Flags agents that need you, are stuck in a loop, or are editing the same file as another agent</li>
@@ -452,7 +467,7 @@
                         </div>
                         <div class="project-card-body">
                         <div class="project-card-kicker"><span>Backend &amp; infrastructure</span><span>2026</span></div>
-                        <h3>Meridian — Investment Research Platform</h3>
+                        <h3>Meridian: Investment Research Platform</h3>
                         <p>Built a containerized investment dashboard spanning Brazilian equities, FIIs, U.S. stocks, and crypto, with live market refreshes and on-demand portfolio return calculations.</p>
                         <ul class="project-proof">
                             <li>Async FastAPI and SQLAlchemy backend with JWT authentication</li>
@@ -481,7 +496,7 @@
                         </div>
                         <div class="project-card-body">
                         <div class="project-card-kicker"><span>Live product</span><span>2026</span></div>
-                        <h3>Cognitra — AI Learning Platform</h3>
+                        <h3>Cognitra: AI Learning Platform</h3>
                         <p>Created an intelligent study workspace that turns recorded lectures and notes into structured learning materials, mind maps, flashcards, and searchable class content.</p>
                         <ul class="project-proof">
                             <li>Speaker-aware transcription through AssemblyAI</li>
@@ -510,7 +525,7 @@
                         </div>
                         <div class="project-card-body">
                         <div class="project-card-kicker"><span>Deployed protocol</span><span>Base Sepolia</span></div>
-                        <h3>ZorAI — AI Image Verification Registry</h3>
+                        <h3>ZorAI: AI Image Verification Registry</h3>
                         <p>Developed a public provenance registry for AI-generated images, combining image identifiers, IPFS metadata, risk information, and a deployed smart contract that can register and verify records.</p>
                         <ul class="project-proof">
                             <li>Deployed Solidity registry on Base Sepolia</li>
@@ -541,7 +556,7 @@
                         <div class="project-card-body">
                         <div class="project-card-kicker"><span>480K plays</span><span>Built in 2025</span></div>
                         <h3>NFL 4th Down Conversion Predictor</h3>
-                        <p>Trained an XGBoost model on 480K plays from the 2013–2024 seasons and evaluated whether its probabilities—not only its classifications—were reliable enough to inform fourth-down decisions.</p>
+                        <p>Trained an XGBoost model on 480K plays from the 2013–2024 seasons and evaluated whether its probabilities, not only its classifications, were reliable enough to inform fourth-down decisions.</p>
                         <ul class="project-proof">
                             <li>62% accuracy and 0.66 ROC-AUC</li>
                             <li>0.23 Brier score for probability calibration</li>
@@ -568,7 +583,7 @@
                         </div>
                         <div class="project-card-body">
                         <div class="project-card-kicker"><span>Featured</span><span>2026</span></div>
-                        <h3>JobNow — AI Job Search Copilot</h3>
+                        <h3>JobNow: AI Job Search Copilot</h3>
                         <p>Built a three-part job-search workspace that turns Gmail into an application tracker, drafts LinkedIn posts from current tech news, and generates tailored LaTeX resumes for live job listings.</p>
                         <ul class="project-proof">
                             <li>Claude-powered classification and document generation</li>
@@ -638,6 +653,7 @@
                     <div class="social-links">
                         <a href="https://github.com/jvitorbarros15" class="social-link" target="_blank" rel="noopener noreferrer" data-track="Contact: GitHub"><i class="fab fa-github"></i> GitHub</a>
                         <a href="https://www.linkedin.com/in/joaovi/" class="social-link" target="_blank" rel="noopener noreferrer" data-track="Contact: LinkedIn"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        <a href="https://orcid.org/0009-0003-0877-2582" class="social-link" target="_blank" rel="noopener noreferrer" data-track="Contact: ORCID"><i class="fab fa-orcid"></i> ORCID</a>
                         <a href="mailto:jvitorbarros15@gmail.com" class="social-link" data-track="Contact: Email"><i class="fas fa-envelope"></i> jvitorbarros15@gmail.com</a>
                         <a href="tel:+18143083273" class="social-link" data-track="Contact: Phone"><i class="fas fa-phone"></i> 814-308-3273</a>
                     </div>
@@ -682,7 +698,7 @@
                         <h3>Experience</h3>
                         <article class="rv-entry">
                             <header class="rv-entry-head">
-                                <h4>Software Development Intern</h4>
+                                <h4><a href="https://github.com/psu-libraries" target="_blank" rel="noopener noreferrer">Software Development Intern</a></h4>
                                 <span class="rv-date">Oct 2025 – Jul 2026</span>
                             </header>
                             <p class="rv-org">Penn State University Libraries · State College, PA</p>
@@ -702,8 +718,19 @@
                             </header>
                             <p class="rv-org">Blockchain Data Intelligence Lab, Penn State · State College, PA</p>
                             <ul class="rv-bullets">
-                                <li>Led QLink (<a href="https://arxiv.org/abs/2512.18488" target="_blank" rel="noopener noreferrer">arXiv:2512.18488</a>) as first author, coordinating 2 faculty and 1 student: a quantum-safe cross-chain bridge (PQC, QKD, HSMs); ICDS 2025 presenter, ranked <strong>top 5</strong> quantum projects.</li>
-                                <li>Ran four Python simulation studies: QKD supplied <strong>62–707x</strong> validator key demand over 5–50 km fiber, and an ablation showed <strong>200x</strong> lower modeled key-compromise risk than classical bridges at under 1 s overhead per transfer.</li>
+                                <li>Led QLink (<a href="https://arxiv.org/abs/2512.18488" target="_blank" rel="noopener noreferrer">arXiv:2512.18488</a>) as first author with 2 faculty and 1 student: a design for a quantum-safe cross-chain bridge combining PQC, QKD, and HSMs. Presented at ICDS 2025, ranked <strong>top 5</strong> quantum projects.</li>
+                                <li>Simulated QKD links between two validators over 5–50 km of fiber; key supply exceeded demand by <strong>at least 50x</strong>. Later audited the paper and wrote a corrected second version, now with co-authors for review.</li>
+                            </ul>
+                        </article>
+                        <article class="rv-entry">
+                            <header class="rv-entry-head">
+                                <h4>Independent Researcher (Sole Author)</h4>
+                                <span class="rv-date">Dec 2026 – Present</span>
+                            </header>
+                            <p class="rv-org">Post-quantum signatures on Ethereum · <a href="https://github.com/jvitorbarros15/pq-bridge-committee" target="_blank" rel="noopener noreferrer">bridge committees</a> · <a href="https://github.com/jvitorbarros15/pq-verifier-vectors" target="_blank" rel="noopener noreferrer">test vectors</a></p>
+                            <ul class="rv-bullets">
+                                <li>Measured the cost of post-quantum signatures for a 31-member Ethereum bridge committee: replacing its keys takes <strong>153M</strong> gas with ML-DSA-44 and <strong>16M</strong> with Falcon-512. Code and data public; preprint in preparation.</li>
+                                <li>Wrote 114 public test vectors for LMS, HSS, and Falcon verifiers; on old versions of two projects they exposed <strong>7 of 8</strong> published bugs.</li>
                             </ul>
                         </article>
                         <article class="rv-entry">
@@ -727,20 +754,20 @@
                             </header>
                             <p class="rv-org">TypeScript, Go, PostgreSQL, Cloudflare Workers</p>
                             <ul class="rv-bullets">
-                                <li>Launched a live public site with <strong>500+ users</strong> covering all 592 deputies who served in 2025: <strong>226K</strong> expense records (R$ 256M), 22.7K bills and 473K roll-call votes, each traceable to its official source.</li>
-                                <li>Built a dual-capture ingestion pipeline that reconciles the open-data API against the annual expense file; a second implementation recomputes every total before release, holding about <strong>180 deputy-months</strong> for review instead of showing R$ 0.</li>
+                                <li>Launched a live public site covering federal deputies and senators: <strong>850,000+</strong> lower-house expense records from 2023 to October 2026, 22.7K bills and 473K roll-call votes, each traceable to its official source.</li>
+                                <li>Built a dual-capture ingestion pipeline that reconciles the open-data API against the annual expense file; a second implementation recomputes every total before release, holding about <strong>180 deputy-months</strong> of 2025 for review instead of showing R$ 0.</li>
                                 <li>Cut first load from <strong>174 MB to 6.4 MB</strong> (613 to 28 requests) by precomputing aggregates, made ranking re-sorts <strong>9x faster</strong> (1.2 s to 0.13 s), and gated every deploy on a PII scan and Playwright checks.</li>
                                 <li>Built a read-only Go and PostgreSQL REST API (OpenAPI 3.1); k6 load tests exposed an endpoint re-aggregating 123K rows per request, and pre-aggregating at load time cut its p95 <strong>~190 ms to ~15 ms</strong> and raised zero-drop throughput <strong>168 to 850+ req/s</strong>.</li>
                             </ul>
                         </article>
                         <article class="rv-entry">
                             <header class="rv-entry-head">
-                                <h4><a href="https://github.com/jvitorbarros15/forja" target="_blank" rel="noopener noreferrer">Forja, Issue-to-PR Software Factory for Claude Code</a></h4>
+                                <h4><a href="https://github.com/jvitorbarros15/forja" target="_blank" rel="noopener noreferrer">Forja, Software Factory for Your GitHub Repo</a></h4>
                                 <span class="rv-date">Nov 2026 – Present</span>
                             </header>
                             <p class="rv-org">Node.js, Claude Code plugins, GitHub CLI</p>
                             <ul class="rv-bullets">
-                                <li>Built an open-source Claude Code plugin that turns a labeled GitHub issue into a reviewed pull request: it writes a spec, builds in its own git worktree, runs the repo's checks, and has other models review by risk tier; nothing merges without approval by default.</li>
+                                <li>Built an open-source software factory for GitHub repos, as a Claude Code plugin: label an issue and it writes the spec, builds the change, has a different model review it, opens the pull request and waits for approval.</li>
                                 <li><strong>453 tests</strong> on Windows, macOS and Linux CI; <strong>7 pull requests</strong> merged on a real Next.js site; issue to merge-ready PR in <strong>2 min 19 s</strong>.</li>
                             </ul>
                         </article>
@@ -825,7 +852,7 @@
                                 <h4>Why Hire Me</h4>
                                 <ul>
                                     <li>Ships production software at scale: enterprise applications serving 40,000+ users.</li>
-                                    <li>Built Clareia, a public transparency site covering all 592 federal deputies and used by 500+ people.</li>
+                                    <li>Built Clareia, a public transparency site covering Brazil's federal deputies and senators, with 850,000+ lower-house expense records.</li>
                                     <li>Integrated HubSpot CRM with an internal UI for 40+ startups at Happy Valley LaunchBox, improving reporting visibility by 45%.</li>
                                     <li>Published quantum-safe Layer 3 research (QLink) and deployed ZorAI, an AI image provenance registry on Base Sepolia.</li>
                                 </ul>
@@ -836,6 +863,7 @@
                                 <p><i class="fas fa-phone"></i> 814-308-3273</p>
                                 <p><i class="fab fa-github"></i> github.com/jvitorbarros15</p>
                                 <p><i class="fab fa-linkedin"></i>linkedin.com/in/joaovi/</p>
+                                <p><i class="fab fa-orcid"></i> <a href="https://orcid.org/0009-0003-0877-2582" target="_blank" rel="noopener noreferrer" data-track="About: ORCID">orcid.org/0009-0003-0877-2582</a></p>
                             </div>
                         </div>
                     </div>
@@ -924,7 +952,7 @@
                 <div class="window-content">
                     <div class="blockchain-container">
                         <h2>My Blockchain Journey</h2>
-                        <p>Two flagship blockchain projects: ZorAI, an AI image provenance registry, and QLink, quantum-safe Layer 3 research. Use "Add Next Block" to step through them.</p>
+                        <p>Four projects: ZorAI, an AI image provenance registry; QLink, quantum-safe Layer 3 research; and two papers in progress on post-quantum signatures for Ethereum. Use "Add Next Block" to step through them.</p>
                         <div class="blockchain" id="blockchain">
                             <!-- Genesis block will be added by JavaScript -->
                         </div>
@@ -1132,18 +1160,18 @@
                 <div class="window-content">
                     <div class="current-section-header">
                         <h2>What I Am Working On</h2>
-                        <p>Updated November 2026. Shipped work is marked shipped; everything else says where it stands.</p>
+                        <p>Updated December 2026. Shipped work is marked shipped; everything else says where it stands.</p>
                     </div>
 
                     <div class="current-project-card" data-track="Current: Clareia">
                         <div class="current-project-top">
                             <div>
                                 <h3>Clareia</h3>
-                                <p class="current-project-subtitle">Public record of Brazilian federal deputies' expense quota, from official Câmara data</p>
+                                <p class="current-project-subtitle">Public record of how Brazil's federal deputies and senators spend their expense quotas, from official data</p>
                             </div>
                             <span class="current-status status-ship">Live</span>
                         </div>
-                        <p>226,510 expense records for 2025 across 592 deputies (R$ 256M), every number linked to its source records. This week: an open data page with monthly CSVs and SHA-256 checksums, a read-only Go API (built and load-tested, not deployed yet), and a fix for a sign error I found in the Câmara's API.</p>
+                        <p>850,000+ expense records from the lower house, 2023 to October 2026, every number linked to its source records. It now covers senators too. An open data page has monthly CSVs with SHA-256 checksums, and a read-only Go API is built and load-tested, not deployed yet.</p>
                         <div class="technologies current-tech">
                             <span class="tech-tag">TypeScript</span>
                             <span class="tech-tag">Go</span>
@@ -1153,7 +1181,7 @@
                         <div class="project-links">
                             <a href="./blueprint.html#clareia" class="btn" data-track="Current: Clareia - Architecture"><i class="fas fa-drafting-compass"></i> Architecture</a>
                             <a href="./case-studies/clareia.html" class="btn" data-track="Current: Clareia - Case Study"><i class="fas fa-book-open"></i> Case Study</a>
-                            <a href="https://clareia.clareia.workers.dev" class="btn" target="_blank" rel="noopener noreferrer" data-track="Current: Clareia - Live"><i class="fas fa-external-link-alt"></i> Live Site</a>
+                            <a href="https://clareia.org" class="btn" target="_blank" rel="noopener noreferrer" data-track="Current: Clareia - Live"><i class="fas fa-external-link-alt"></i> Live Site</a>
                             <a href="https://github.com/jvitorbarros15/clareia" class="btn" target="_blank" rel="noopener noreferrer" data-track="Current: Clareia - GitHub"><i class="fab fa-github"></i> View Code</a>
                         </div>
                     </div>
@@ -1244,6 +1272,137 @@
                 </div>
             </div>
 
+            <!-- Research Window -->
+            <div id="research-window" class="window">
+                <div class="window-header">
+                    <div class="window-title">
+                        <i class="fas fa-flask window-icon"></i>
+                        <span>Research</span>
+                    </div>
+                    <div class="window-controls">
+                        <button class="minimize-btn"><i class="fas fa-window-minimize"></i></button>
+                        <button class="maximize-btn"><i class="fas fa-window-maximize"></i></button>
+                        <button class="close-btn"><i class="fas fa-times"></i></button>
+                    </div>
+                </div>
+                <div class="window-content">
+                    <div class="current-section-header">
+                        <h2>Research</h2>
+                        <p>Quantum-safe security for blockchains. ORCID: <a href="https://orcid.org/0009-0003-0877-2582" target="_blank" rel="noopener noreferrer" data-track="Research: ORCID">0009-0003-0877-2582</a></p>
+                    </div>
+
+                    <div class="current-project-card" data-track="Research: QLink">
+                        <div class="current-project-top">
+                            <div>
+                                <h3>QLink: Quantum-Safe Bridge Architecture for Blockchain Interoperability</h3>
+                                <p class="current-project-subtitle">First author · arXiv:2512.18488</p>
+                            </div>
+                            <span class="current-status status-ship">On arXiv</span>
+                        </div>
+                        <p>A bridge design that combines quantum key distribution, post-quantum signatures and hardware key custody. In simulation, quantum key supply between two validators exceeded demand by at least 50× over 5 to 50 km of fiber.</p>
+                        <div class="project-links">
+                            <a href="https://arxiv.org/abs/2512.18488" class="btn" target="_blank" rel="noopener noreferrer" data-track="Research: QLink - Read the paper"><i class="fas fa-file-lines"></i> Read the paper</a>
+                        </div>
+                    </div>
+
+                    <div class="current-section-header">
+                        <h2>Papers, under research</h2>
+                        <p>Work in progress, not peer reviewed yet.</p>
+                    </div>
+
+                    <div class="current-project-card" data-track="Research: pq-bridge-committee">
+                        <div class="current-project-top">
+                            <div>
+                                <h3>Post-Quantum Bridge Committees on Ethereum: Measuring ML-DSA, Falcon and LMS</h3>
+                                <p class="current-project-subtitle">Code, contracts and raw results are public</p>
+                            </div>
+                            <span class="current-status status-research">Finished Dec 2026</span>
+                        </div>
+                        <p>Single author, finished December 2026. Not on arXiv or peer reviewed yet.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/jvitorbarros15/pq-bridge-committee" class="btn" target="_blank" rel="noopener noreferrer" data-track="Research: pq-bridge-committee - View Code"><i class="fab fa-github"></i> View Code</a>
+                        </div>
+                    </div>
+
+                    <div class="current-project-card" data-track="Research: pq-verifier-vectors">
+                        <div class="current-project-top">
+                            <div>
+                                <h3>Negative and Boundary Test Vectors for LMS, HSS and Falcon: What Valid Signatures Miss in Ethereum Verifiers</h3>
+                                <p class="current-project-subtitle">Vectors, scripts and raw results are public</p>
+                            </div>
+                            <span class="current-status status-research">Draft</span>
+                        </div>
+                        <p>Single author, draft. 114 test cases, 99 of them must be rejected.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/jvitorbarros15/pq-verifier-vectors" class="btn" target="_blank" rel="noopener noreferrer" data-track="Research: pq-verifier-vectors - View Code"><i class="fab fa-github"></i> View Code</a>
+                        </div>
+                    </div>
+
+                    <div class="current-project-card" data-track="Research: drafts">
+                        <div class="current-project-top">
+                            <div>
+                                <h3>Also in draft</h3>
+                                <p class="current-project-subtitle">Two more topics</p>
+                            </div>
+                            <span class="current-status status-research">In draft</span>
+                        </div>
+                        <p>Git repository growth with post-quantum signed commits, and quantum circuit equivalence tools that give wrong answers.</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Channels Window -->
+            <div id="channels-window" class="window">
+                <div class="window-header">
+                    <div class="window-title">
+                        <i class="fas fa-video window-icon"></i>
+                        <span>Channels</span>
+                    </div>
+                    <div class="window-controls">
+                        <button class="minimize-btn"><i class="fas fa-window-minimize"></i></button>
+                        <button class="maximize-btn"><i class="fas fa-window-maximize"></i></button>
+                        <button class="close-btn"><i class="fas fa-times"></i></button>
+                    </div>
+                </div>
+                <div class="window-content">
+                    <div class="current-section-header">
+                        <h2>Channels</h2>
+                        <p>Two channels I run: animated stories in Portuguese, and AI and tech.</p>
+                    </div>
+
+                    <div class="current-project-card" data-track="Channels: Contos de Bloco">
+                        <div class="current-project-top">
+                            <div>
+                                <h3>Contos de Bloco</h3>
+                                <p class="current-project-subtitle">Animated story channel in Portuguese</p>
+                            </div>
+                            <span class="current-status status-ship">2.78M views</span>
+                        </div>
+                        <p>2.78 million views on YouTube and TikTok since late November 2026 (as of Dec 28). The giant rabbit episode has 667,000 views.</p>
+                        <div class="project-links">
+                            <a href="https://www.youtube.com/channel/UCU0JnXlaEZ-3rUB0Z3vRxkw" class="btn" target="_blank" rel="noopener noreferrer" data-track="Channels: Contos de Bloco - YouTube"><i class="fab fa-youtube"></i> YouTube</a>
+                            <a href="https://www.tiktok.com/@contos.de.bloco" class="btn" target="_blank" rel="noopener noreferrer" data-track="Channels: Contos de Bloco - TikTok"><i class="fab fa-tiktok"></i> TikTok</a>
+                        </div>
+                    </div>
+
+                    <div class="current-project-card" data-track="Channels: EnergIAzado">
+                        <div class="current-project-top">
+                            <div>
+                                <h3>EnergIAzado</h3>
+                                <p class="current-project-subtitle">AI, agents and tech</p>
+                            </div>
+                            <span class="current-status status-research">YouTube</span>
+                        </div>
+                        <p>Tech channel where I teach people how to use AI and skills, build things with agents, test new models and talk about tech in general.</p>
+                        <div class="project-links">
+                            <a href="https://www.youtube.com/@EnergIAzado" class="btn" target="_blank" rel="noopener noreferrer" data-track="Channels: EnergIAzado - YouTube"><i class="fab fa-youtube"></i> YouTube</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
             <!-- Terminal Window -->
             <div id="terminal-window" class="window">
                 <div class="window-header">
@@ -1274,7 +1433,7 @@
                                 class="terminal-input"
                                 autocomplete="off"
                                 spellcheck="false"
-                                placeholder="try: about, projects, resume, github"
+                                placeholder="try: about, projects, research, channels"
                             >
                         </form>
                     </div>
@@ -1310,7 +1469,6 @@
                             <p class="playlist-subtitle" id="playlist-subtitle">The songs I come back to when I want to focus, breathe, and feel grounded</p>
                             <p class="playlist-description" id="playlist-description">A playlist I keep on while working.</p>
                             <div class="project-links">
-                            <a href="./blueprint.html#agents" class="btn" data-track="Current: AI Workflow - Architecture"><i class="fas fa-drafting-compass"></i> Architecture</a>
                                 <a href="https://open.spotify.com/playlist/37i9dQZEVXd0oRUtzDucvP?si=a3f057bdac4a4cf2" class="btn" target="_blank" rel="noopener noreferrer" data-track="Playlist: Open Spotify" id="playlist-primary-link"><i class="fab fa-spotify"></i> Open in Spotify</a>
                             </div>
                         </div>
@@ -1418,6 +1576,14 @@
                 <button class="start-menu-app" type="button" data-start-window="current" data-search="current work now clareia api projects">
                     <span class="start-menu-app-icon app-icon-current"><i class="fas fa-bolt" aria-hidden="true"></i></span>
                     <span>Current Work</span>
+                </button>
+                <button class="start-menu-app" type="button" data-start-window="research" data-search="research papers qlink arxiv orcid post-quantum ethereum falcon lms">
+                    <span class="start-menu-app-icon app-icon-about"><i class="fas fa-flask" aria-hidden="true"></i></span>
+                    <span>Research</span>
+                </button>
+                <button class="start-menu-app" type="button" data-start-window="channels" data-search="channels youtube tiktok contos de bloco energiazado videos">
+                    <span class="start-menu-app-icon app-icon-current"><i class="fas fa-video" aria-hidden="true"></i></span>
+                    <span>Channels</span>
                 </button>
                 <button class="start-menu-app" type="button" data-start-window="certifications" data-search="certifications credentials ai machine learning">
                     <span class="start-menu-app-icon app-icon-certs"><i class="fas fa-certificate" aria-hidden="true"></i></span>

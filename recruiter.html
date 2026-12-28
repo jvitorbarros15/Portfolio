@@ -7,7 +7,7 @@
     <meta name="theme-color" content="#f6fbfc">
     <link rel="canonical" href="https://www.joaovitorbarros.dev/recruiter.html">
     <meta property="og:type" content="profile">
-    <meta property="og:title" content="Joao Vitor — Recruiter Quick View">
+    <meta property="og:title" content="Joao Vitor: Recruiter Quick View">
     <meta property="og:description" content="Software and AI developer with production experience, published research, and full-stack product delivery.">
     <meta property="og:url" content="https://www.joaovitorbarros.dev/recruiter.html">
     <meta property="og:image" content="https://www.joaovitorbarros.dev/docs/portfolio-og.jpg">
@@ -82,7 +82,8 @@
                     ],
                     "sameAs": [
                             "https://github.com/jvitorbarros15",
-                            "https://www.linkedin.com/in/joaovi/"
+                            "https://www.linkedin.com/in/joaovi/",
+                            "https://orcid.org/0009-0003-0877-2582"
                     ]
             }
     }
@@ -97,6 +98,8 @@
             <a href="#evidence">Evidence</a>
             <a href="#experience">Experience</a>
             <a href="#work">Work</a>
+            <a href="#research">Research</a>
+            <a href="#channels">Channels</a>
             <a href="#contact">Contact</a>
         </nav>
     </header>
@@ -113,6 +116,7 @@
                     <a class="button primary" href="./files/Joao_Vitor_Barros_da_Silva_Resume.pdf" download>Download resume (PDF)</a>
                     <button class="button copy-email" type="button" data-email="jvitorbarros15@gmail.com"><span aria-live="polite">jvitorbarros15@gmail.com</span></button>
                     <a class="button" href="https://www.linkedin.com/in/joaovi/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a class="button" href="https://orcid.org/0009-0003-0877-2582" target="_blank" rel="noopener noreferrer">ORCID</a>
                     <a class="button" href="https://github.com/jvitorbarros15" target="_blank" rel="noopener noreferrer">GitHub</a>
                 </div>
             </div>
@@ -144,13 +148,13 @@
                 </thead>
                 <tbody>
                     <tr>
-                        <th scope="row"><span>226K+</span></th>
-                        <td>Expense records (R$ 256M) served by a public transparency site covering all 592 Brazilian federal deputies, alongside 22,700 bills and 473,000 roll-call votes, each traceable to its official source.</td>
+                        <th scope="row"><span>850K+</span></th>
+                        <td>Expense records from the lower house, 2023 to October 2026, on a public transparency site covering Brazilian federal deputies and senators, alongside 22,700 bills and 473,000 roll-call votes, each traceable to its official source.</td>
                         <td>Clareia</td>
                     </tr>
                     <tr>
                         <th scope="row"><span>~180</span></th>
-                        <td>Unconfirmed deputy-months held for review instead of shown as R$0, flagged by a second implementation that re-audits every total.</td>
+                        <td>Unconfirmed deputy-months of 2025 held for review instead of shown as R$0, flagged by a second implementation that re-audits every total.</td>
                         <td>Clareia ingestion pipeline</td>
                     </tr>
                     <tr>
@@ -184,14 +188,9 @@
                         <td>Happy Valley LaunchBox, PNC Bank</td>
                     </tr>
                     <tr>
-                        <th scope="row"><span>7</span></th>
-                        <td>Validators in the simulation behind QLink, my first-author paper on quantum-safe blockchain interoperability. <a class="text-link" href="https://arxiv.org/pdf/2512.18488" target="_blank" rel="noopener noreferrer">Read the paper</a></td>
-                        <td>Blockchain Data Intelligence Lab</td>
-                    </tr>
-                    <tr>
-                        <th scope="row"><span>707×</span></th>
-                        <td>Throughput gain measured with sub-second latency across a parameter sweep of link conditions in that seven-validator simulation.</td>
-                        <td>QLink simulation</td>
+                        <th scope="row"><span>50×</span></th>
+                        <td>Minimum margin of quantum key supply over demand between two simulated validators, at 5 to 50 km of fiber, in QLink, my first-author paper on quantum-safe blockchain interoperability. <a class="text-link" href="https://arxiv.org/pdf/2512.18488" target="_blank" rel="noopener noreferrer">Read the paper</a></td>
+                        <td>QLink, Blockchain Data Intelligence Lab</td>
                     </tr>
                 </tbody>
             </table>
@@ -200,7 +199,7 @@
         <section class="section shell" id="experience" aria-labelledby="experience-heading">
             <div class="section-head">
                 <h2 id="experience-heading">Experience</h2>
-                <p>Five roles since 2022, engineering work first.</p>
+                <p>Six roles since 2022, engineering work first.</p>
             </div>
 
             <div class="ledger">
@@ -220,13 +219,26 @@
                 </article>
 
                 <article>
+                    <p class="when mono">Dec 2026 – Present</p>
+                    <div>
+                        <h3>Independent Researcher (Sole Author)</h3>
+                        <p class="org">Post-quantum signatures on Ethereum</p>
+                        <ul>
+                            <li>Measured the cost of post-quantum signatures for a 31-member Ethereum bridge committee: replacing its keys takes 153M gas with ML-DSA-44 and 16M with Falcon-512. Code and data public; preprint in preparation.</li>
+                            <li>Wrote 114 public test vectors for LMS, HSS, and Falcon verifiers; on old versions of two projects they exposed 7 of 8 published bugs.</li>
+                        </ul>
+                        <p class="after"><a class="text-link" href="#research">See the papers</a></p>
+                    </div>
+                </article>
+
+                <article>
                     <p class="when mono">Feb 2025 – Present</p>
                     <div>
                         <h3>Lead Researcher</h3>
                         <p class="org">Blockchain Data Intelligence Lab</p>
-                        <p class="body">First author of QLink, a published quantum-safe interoperability protocol, backed by a seven-validator simulation I wrote in Python.</p>
+                        <p class="body">First author of QLink, a quantum-safe interoperability protocol on arXiv, backed by network simulations.</p>
                         <ul>
-                            <li>Ran the simulation across a parameter sweep of link conditions, measuring 707× throughput gains at sub-second latency.</li>
+                            <li>Simulated QKD links between two validators over 5 to 50 km of fiber; key supply exceeded demand by at least 50×. Later audited the paper and wrote a corrected second version, now with co-authors for review.</li>
                             <li>Selected presenter at the Penn State ICDS Symposium 2025; judges ranked QLink among the top 5 quantum projects.</li>
                         </ul>
                         <p class="after"><a class="text-link" href="https://arxiv.org/pdf/2512.18488" target="_blank" rel="noopener noreferrer">Read the research</a></p>
@@ -335,13 +347,13 @@
                 <div class="pair">
                     <article class="entry">
                         <div>
-                            <p class="role mono">Public data · 500+ users</p>
+                            <p class="role mono">Public data · Live site</p>
                             <h3>Clareia</h3>
-                            <p class="what">Brazil Congress transparency site covering all 592 federal deputies: 226,000+ expense records, 22,700 bills, and 473,000 roll-call votes. A dual-capture pipeline reconciles the Chamber's open-data API against its annual CEAP file, and an independent re-audit holds ~180 unconfirmed deputy-months for review instead of showing them as R$0.</p>
+                            <p class="what">Brazil Congress transparency site covering federal deputies and senators: 850,000+ expense records from the lower house, 2023 to October 2026, 22,700 bills, and 473,000 roll-call votes. A dual-capture pipeline reconciles the Chamber's open-data API against its annual CEAP file, and a second implementation re-audits every total and held ~180 unconfirmed deputy-months of 2025 for review instead of showing them as R$0.</p>
                             <ul class="built mono"><li>TypeScript</li><li>PostgreSQL</li><li>Playwright</li><li>Cloudflare</li></ul>
                             <div class="links">
                                 <a href="./case-studies/clareia.html">Case study</a>
-                                <a href="https://clareia.clareia.workers.dev/" target="_blank" rel="noopener noreferrer">Live site</a>
+                                <a href="https://clareia.org" target="_blank" rel="noopener noreferrer">Live site</a>
                                 <a href="https://github.com/jvitorbarros15/clareia" target="_blank" rel="noopener noreferrer">Source</a>
                             </div>
                         </div>
@@ -351,7 +363,7 @@
                         <div>
                             <p class="role mono">Open source · Claude Code plugin</p>
                             <h3>Forja</h3>
-                            <p class="what">A software factory for a GitHub repository. Label an issue and Forja writes a spec, builds the change in its own git worktree, runs the repo's checks, has other models review it by risk tier and opens the pull request; by default nothing merges until I approve. 453 tests with CI on Windows, macOS and Linux, and 7 pull requests merged on a real Next.js site.</p>
+                            <p class="what">Forja is a software factory for your GitHub repo. You label an issue, and it writes the spec, builds the change, has a different model review it, opens the pull request and waits for approval. 453 tests with CI on Windows, macOS and Linux, and 7 pull requests merged on a real Next.js site.</p>
                             <ul class="built mono"><li>Node.js</li><li>Claude Code plugins</li><li>GitHub CLI</li><li>Ollama</li></ul>
                             <div class="links">
                                 <a href="./blueprint.html#forja">Architecture</a>
@@ -385,6 +397,69 @@
                                 <a href="./case-studies/zorai.html">Case study</a>
                                 <a href="https://zorai.vercel.app" target="_blank" rel="noopener noreferrer">Live app</a>
                                 <a href="https://github.com/jvitorbarros15/zorai" target="_blank" rel="noopener noreferrer">Source</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section shell" id="research" aria-labelledby="research-heading">
+            <div class="section-head">
+                <h2 id="research-heading">Papers, under research</h2>
+                <p>Work in progress, not peer reviewed yet. Also in draft: Git repository growth with post-quantum signed commits, and quantum circuit equivalence tools that give wrong answers. <a class="text-link" href="https://orcid.org/0009-0003-0877-2582" target="_blank" rel="noopener noreferrer">ORCID profile</a></p>
+            </div>
+            <div class="work">
+                <div class="pair">
+                    <article class="entry">
+                        <div>
+                            <p class="role mono">Finished Dec 2026</p>
+                            <h3>Post-Quantum Bridge Committees on Ethereum: Measuring ML-DSA, Falcon and LMS</h3>
+                            <p class="what">Single author, finished December 2026. Not on arXiv or peer reviewed yet.</p>
+                            <div class="links">
+                                <a href="https://github.com/jvitorbarros15/pq-bridge-committee" target="_blank" rel="noopener noreferrer">Source</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="entry">
+                        <div>
+                            <p class="role mono">Draft</p>
+                            <h3>Negative and Boundary Test Vectors for LMS, HSS and Falcon: What Valid Signatures Miss in Ethereum Verifiers</h3>
+                            <p class="what">Single author, draft. 114 test cases, 99 of them must be rejected.</p>
+                            <div class="links">
+                                <a href="https://github.com/jvitorbarros15/pq-verifier-vectors" target="_blank" rel="noopener noreferrer">Source</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section shell" id="channels" aria-labelledby="channels-heading">
+            <div class="section-head">
+                <h2 id="channels-heading">Channels</h2>
+                <p>Two channels I run: animated stories in Portuguese, and AI and tech.</p>
+            </div>
+            <div class="work">
+                <div class="pair">
+                    <article class="entry">
+                        <div>
+                            <p class="role mono">Animation · Portuguese</p>
+                            <h3>Contos de Bloco</h3>
+                            <p class="what">Animated story channel in Portuguese. 2.78 million views on YouTube and TikTok since late November 2026 (as of Dec 28). The giant rabbit episode has 667,000 views.</p>
+                            <div class="links">
+                                <a href="https://www.youtube.com/channel/UCU0JnXlaEZ-3rUB0Z3vRxkw" target="_blank" rel="noopener noreferrer">YouTube</a>
+                                <a href="https://www.tiktok.com/@contos.de.bloco" target="_blank" rel="noopener noreferrer">TikTok</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="entry">
+                        <div>
+                            <p class="role mono">AI and tech</p>
+                            <h3>EnergIAzado</h3>
+                            <p class="what">Tech channel where I teach people how to use AI and skills, build things with agents, test new models and talk about tech in general.</p>
+                            <div class="links">
+                                <a href="https://www.youtube.com/@EnergIAzado" target="_blank" rel="noopener noreferrer">YouTube</a>
                             </div>
                         </div>
                     </article>

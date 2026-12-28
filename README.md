@@ -1,8 +1,8 @@
-# João Vitor Barros da Silva — Portfolio
+# João Vitor Barros da Silva: Portfolio
 
 Interactive software-engineering portfolio presented as a Windows 11 desktop, with draggable application windows, a searchable Start menu, a working terminal, and customizable wallpaper.
 
-[Live portfolio](https://www.joaovitorbarros.dev) · [Recruiter quick view](https://www.joaovitorbarros.dev/recruiter.html) · [GitHub profile](https://github.com/jvitorbarros15) · [LinkedIn](https://www.linkedin.com/in/joao-vitor-barros-da-silva)
+[Live portfolio](https://www.joaovitorbarros.dev) · [Recruiter quick view](https://www.joaovitorbarros.dev/recruiter.html) · [GitHub profile](https://github.com/jvitorbarros15) · [LinkedIn](https://www.linkedin.com/in/joaovi/)
 
 ![Portfolio desktop](docs/preview.png)
 

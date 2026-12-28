@@ -329,6 +329,8 @@ function getPinnedSystemIconPosition(icon) {
         'about',
         'blockchain',
         'certifications',
+        'research',
+        'channels',
         'current',
         'terminal',
         'blueprint',
@@ -1384,9 +1386,9 @@ function createGenesisBlock() {
         index: 0,
         timestamp: new Date().toISOString(),
         data: {
-            title: "Genesis Block - Blockchain Journey",
-            description: "Welcome to my blockchain journey! From an AI-image provenance registry on Base Sepolia to published quantum-safe Layer 3 research, I explore practical Web3 security and interoperability. Add blocks to view the flagship work.",
-            technologies: ["Blockchain", "Quantum Security", "Layer 3", "Web3", "Interoperability"]
+            title: "Genesis Block: Blockchain Journey",
+            description: "Welcome to my blockchain journey! From an AI-image provenance registry on Base Sepolia to quantum-safe bridges and post-quantum signatures on Ethereum, I work on practical Web3 security. Add blocks to see the work.",
+            technologies: ["Blockchain", "Post-Quantum", "Ethereum", "Web3"]
         },
         previousHash: "0000000000000000",
         hash: calculateHash(0, new Date().toISOString(), { title: "Genesis Block" }, "0000000000000000")
@@ -1430,14 +1432,28 @@ function createBlock(index, previousBlock) {
 
 const BLOCKCHAIN_PROJECTS = [
     {
-        title: "ZorAI – AI Image Provenance Registry",
+        title: "ZorAI: AI Image Provenance Registry",
         description: "Built and deployed a full-stack registry for AI-generated image identifiers, connecting a Next.js interface and server API routes to IPFS metadata and a Solidity contract on Base Sepolia.",
-        technologies: ["Next.js", "React", "Solidity", "Hardhat", "IPFS", "Ethers.js", "Base Sepolia"]
+        technologies: ["Next.js", "React", "Solidity", "Hardhat", "IPFS", "Ethers.js", "Base Sepolia"],
+        link: "./case-studies/zorai.html"
     },
     {
-        title: "QLink – Quantum-Safe Layer 3 Protocol",
-        description: "Published quantum-safe Layer 3 interoperability research combining post-quantum cryptography and quantum key distribution. A Python simulation measured a 7-validator network across changing link conditions, including the regimes where the design degraded.",
-        technologies: ["Layer 3", "Post-Quantum Cryptography", "QKD", "Cross-Chain", "Validator Network", "Quantum Security"]
+        title: "QLink: Quantum-Safe Layer 3 Protocol",
+        description: "Published quantum-safe Layer 3 interoperability research combining post-quantum cryptography and quantum key distribution. In simulation, quantum key supply between two validators exceeded demand by at least 50× over 5 to 50 km of fiber.",
+        technologies: ["Layer 3", "Post-Quantum Cryptography", "QKD", "Cross-Chain", "Validator Network", "Quantum Security"],
+        link: "https://arxiv.org/abs/2512.18488"
+    },
+    {
+        title: "Post-Quantum Bridge Committees on Ethereum",
+        description: "Single-author paper, finished December 2026, not peer reviewed yet. Measures ML-DSA, Falcon and LMS signatures for a 31-member bridge committee: replacing its keys takes 153M gas with ML-DSA-44 and 16M with Falcon-512.",
+        technologies: ["Ethereum", "Solidity", "ML-DSA", "Falcon", "LMS"],
+        link: "https://github.com/jvitorbarros15/pq-bridge-committee"
+    },
+    {
+        title: "Test Vectors for LMS, HSS and Falcon Verifiers",
+        description: "Single-author paper, in draft. 114 public test cases, 99 of which must be rejected. On old versions of two projects they exposed 7 of 8 published bugs.",
+        technologies: ["Ethereum", "Falcon", "LMS", "HSS", "Security Testing"],
+        link: "https://github.com/jvitorbarros15/pq-verifier-vectors"
     }
 ];
 
@@ -1471,7 +1487,7 @@ function renderBlockchain(blockchain) {
                 <span class="timestamp">${dateFormatted}</span>
             </div>
             <div class="block-content">
-                <h3 class="project-title">${block.data.title}</h3>
+                <h3 class="project-title">${block.data.link ? `<a href="${block.data.link}" target="_blank" rel="noopener noreferrer">${block.data.title}</a>` : block.data.title}</h3>
                 <p class="project-description">${description}</p>
                 <div class="technologies">
                     ${block.data.technologies.map(tech => `<span class="technology">${tech}</span>`).join('')}
@@ -1821,8 +1837,8 @@ function changeWallpaper(type, customWallpaper = null) {
                     <p class="welcome-message">Recent Penn State graduate building production software and applied AI.</p>
                     <p class="welcome-message" style="font-size: 0.9rem; margin-top: 10px;">Open Start for recruiter shortcuts, projects, and experience.</p>
                     <nav class="featured-work" aria-label="Featured work">
-                        <a href="./case-studies/clareia.html" data-track="Featured: Clareia"><strong>Clareia</strong><span>592 deputies, R$ 256M traced</span></a>
-                        <a href="./blueprint.html#forja" data-track="Featured: Forja"><strong>Forja</strong><span>issue to reviewed PR</span></a>
+                        <a href="./case-studies/clareia.html" data-track="Featured: Clareia"><strong>Clareia</strong><span>850K+ expenses, each sourced</span></a>
+                        <a href="./blueprint.html#forja" data-track="Featured: Forja"><strong>Forja</strong><span>software factory for GitHub</span></a>
                         <a href="./blueprint.html#kaizen" data-track="Featured: kaizen-loop"><strong>kaizen-loop</strong><span>scores coding agents</span></a>
                     </nav>
                 </div>
@@ -1869,8 +1885,8 @@ function changeWallpaper(type, customWallpaper = null) {
                         <p class="welcome-message">Recent Penn State graduate building production software and applied AI.</p>
                         <p class="welcome-message" style="font-size: 0.9rem; margin-top: 10px;">Open Start for recruiter shortcuts, projects, and experience.</p>
                     <nav class="featured-work" aria-label="Featured work">
-                        <a href="./case-studies/clareia.html" data-track="Featured: Clareia"><strong>Clareia</strong><span>592 deputies, R$ 256M traced</span></a>
-                        <a href="./blueprint.html#forja" data-track="Featured: Forja"><strong>Forja</strong><span>issue to reviewed PR</span></a>
+                        <a href="./case-studies/clareia.html" data-track="Featured: Clareia"><strong>Clareia</strong><span>850K+ expenses, each sourced</span></a>
+                        <a href="./blueprint.html#forja" data-track="Featured: Forja"><strong>Forja</strong><span>software factory for GitHub</span></a>
                         <a href="./blueprint.html#kaizen" data-track="Featured: kaizen-loop"><strong>kaizen-loop</strong><span>scores coding agents</span></a>
                     </nav>
                     </div>
@@ -1893,8 +1909,8 @@ function changeWallpaper(type, customWallpaper = null) {
                     <p class="welcome-message">Recent Penn State graduate building production software and applied AI.</p>
                     <p class="welcome-message" style="font-size: 0.9rem; margin-top: 10px;">Open Start for recruiter shortcuts, projects, and experience.</p>
                     <nav class="featured-work" aria-label="Featured work">
-                        <a href="./case-studies/clareia.html" data-track="Featured: Clareia"><strong>Clareia</strong><span>592 deputies, R$ 256M traced</span></a>
-                        <a href="./blueprint.html#forja" data-track="Featured: Forja"><strong>Forja</strong><span>issue to reviewed PR</span></a>
+                        <a href="./case-studies/clareia.html" data-track="Featured: Clareia"><strong>Clareia</strong><span>850K+ expenses, each sourced</span></a>
+                        <a href="./blueprint.html#forja" data-track="Featured: Forja"><strong>Forja</strong><span>software factory for GitHub</span></a>
                         <a href="./blueprint.html#kaizen" data-track="Featured: kaizen-loop"><strong>kaizen-loop</strong><span>scores coding agents</span></a>
                     </nav>
                 </div>
@@ -2121,7 +2137,7 @@ function setupContextMenu() {
             const windowType = icon.getAttribute('data-window');
             
             // Check if this is a system icon
-            const systemIcons = ['projects', 'contact', 'resume', 'about', 'blockchain', 'certifications', 'current', 'terminal', 'playlist', 'trash'];
+            const systemIcons = ['projects', 'contact', 'resume', 'about', 'blockchain', 'certifications', 'research', 'channels', 'current', 'terminal', 'playlist', 'trash'];
             const isSystemIcon = systemIcons.includes(windowType);
             
             // Position and show appropriate menu
@@ -2286,6 +2302,7 @@ function setupPortfolioTerminal() {
         blockchain: () => launchSystemTarget('blockchain', 'Opening Blockchain Projects...'),
         certifications: () => launchSystemTarget('certifications', 'Opening Certifications...'),
         current: () => launchSystemTarget('current', 'Opening Current.exe...'),
+        channels: () => launchSystemTarget('channels', 'Opening Channels...'),
         playlist: () => launchSystemTarget('playlist', 'Opening My Playlist...'),
         github: () => launchSystemTarget('github', 'Launching GitHub profile...'),
         linkedin: () => launchSystemTarget('linkedin', 'Launching LinkedIn...'),
@@ -2325,7 +2342,7 @@ function setupPortfolioTerminal() {
             case 'help':
                 printTerminalLine('Commands: ls, dir, tree, cd, pwd, open, cat, mkdir, touch, rm, del, cls, clear, help');
                 printTerminalLine('Portfolio: whoami, skills, research, hireme');
-                printTerminalLine('Shortcuts: about, resume, projects, contact, blockchain, certifications, current, playlist, github, linkedin');
+                printTerminalLine('Shortcuts: about, resume, projects, contact, blockchain, certifications, research, channels, current, playlist, github, linkedin');
                 break;
             case 'ls':
             case 'dir':
@@ -2615,6 +2632,8 @@ function setupPortfolioTerminal() {
                 { name: 'contact', kind: 'system', label: '<APP>', id: 'contact' },
                 { name: 'blockchain', kind: 'system', label: '<APP>', id: 'blockchain' },
                 { name: 'certifications', kind: 'system', label: '<APP>', id: 'certifications' },
+                { name: 'research', kind: 'system', label: '<APP>', id: 'research' },
+                { name: 'channels', kind: 'system', label: '<APP>', id: 'channels' },
                 { name: 'current', kind: 'system', label: '<APP>', id: 'current' },
                 { name: 'playlist', kind: 'system', label: '<APP>', id: 'playlist' },
                 { name: 'github', kind: 'system', label: '<LINK>', id: 'github' },
@@ -2664,11 +2683,16 @@ function setupPortfolioTerminal() {
         printTerminalLine('QLink Research');
         printTerminalLine('Quantum-safe interoperability research focused on cross-chain security, validator simulation, and key refresh design.');
         printTerminalLine('Paper: https://arxiv.org/pdf/2512.18488');
+        printTerminalLine('Under research, not peer reviewed yet:');
+        printTerminalLine('- Post-Quantum Bridge Committees on Ethereum: Measuring ML-DSA, Falcon and LMS');
+        printTerminalLine('- Negative and Boundary Test Vectors for LMS, HSS and Falcon: What Valid Signatures Miss in Ethereum Verifiers (draft)');
+        printTerminalLine('ORCID: https://orcid.org/0009-0003-0877-2582');
+        printTerminalLine('Type "open research" for the full list.');
     }
 
     function printHireMeSummary() {
         printTerminalLine('Why hire me');
-        printTerminalLine('- Clareia: public transparency site for 592 deputies, used by 500+ people.');
+        printTerminalLine('- Clareia: public transparency site for Brazil\'s federal deputies and senators, 850,000+ lower-house expense records.');
         printTerminalLine('- I can move between SWE, AI/ML, and research-heavy work.');
         printTerminalLine('- Enterprise applications serving 40,000+ users.');
     }
@@ -3361,7 +3385,7 @@ function renameFile(icon) {
     const windowType = icon.getAttribute('data-window');
     
     // Check if this is a system icon that should not be renamed
-    const systemIcons = ['projects', 'contact', 'resume', 'about', 'blockchain', 'certifications', 'current', 'terminal', 'playlist', 'trash'];
+    const systemIcons = ['projects', 'contact', 'resume', 'about', 'blockchain', 'certifications', 'research', 'channels', 'current', 'terminal', 'playlist', 'trash'];
     if (systemIcons.includes(windowType)) {
         // For system files, just show the current name instead of allowing a rename
         alert(`This is a system file: "${currentName}"`);
@@ -3406,7 +3430,7 @@ function deleteFile(icon) {
     const windowType = icon.getAttribute('data-window');
     
     // Check if this is a system icon that should not be deleted
-    const systemIcons = ['projects', 'contact', 'resume', 'about', 'blockchain', 'certifications', 'current', 'terminal', 'playlist', 'trash'];
+    const systemIcons = ['projects', 'contact', 'resume', 'about', 'blockchain', 'certifications', 'research', 'channels', 'current', 'terminal', 'playlist', 'trash'];
     if (systemIcons.includes(windowType)) {
         alert("This is a system file and cannot be deleted.");
         return;

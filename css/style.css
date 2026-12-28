@@ -1573,6 +1573,12 @@ body {
     color: var(--ink);
 }
 
+.current-section-header a,
+.rv-org a,
+.contact-info a {
+    color: var(--accent);
+}
+
 .current-project-card {
     margin-bottom: 20px;
     padding: 20px;
@@ -1953,7 +1959,7 @@ body {
 
 .block {
     width: 280px;
-    height: 280px;
+    min-height: 280px;
     background: var(--surface-3);
     border-radius: 8px;
     color: var(--ink);
@@ -2033,12 +2039,14 @@ body {
     color: var(--accent);
 }
 
+.block .project-title a {
+    color: inherit;
+}
+
 .block .project-description {
     font-size: 14px;
     margin-bottom: 10px;
     line-height: 1.4;
-    max-height: 100px;
-    overflow-y: auto;
 }
 
 .block .technologies {
@@ -2060,7 +2068,7 @@ body {
     justify-content: center;
     align-items: center;
     width: 280px;
-    height: 280px;
+    min-height: 280px;
     background: color-mix(in srgb, var(--accent-deep) 10%, transparent);
     border: 2px dashed var(--line);
     border-radius: 8px;
@@ -3169,10 +3177,12 @@ body {
 .icon-img.folder-icon i,
 .icon-img.certifications-icon i { color: var(--accent); }
 .icon-img.contact-icon i,
+.icon-img.research-icon i,
 .icon-img.blockchain-icon i,
 .icon-img.blueprint-icon i { color: var(--verdigris); }
 .icon-img.about-icon i,
 .icon-img.current-icon i,
+.icon-img.channels-icon i,
 .icon-img.playlist-icon i { color: var(--warn); }
 .icon-img.resume-icon i { color: var(--ink); }
 .icon-img.terminal-icon i { color: var(--ok); }
